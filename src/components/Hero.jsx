@@ -1,5 +1,5 @@
-import { Section } from "lucide-react";
 import profile from "../assets/profile.jpeg";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 
 function Hero() {
     return (
@@ -23,6 +23,20 @@ function Hero() {
                         href="#cv"
                         className="border-2 border-brand text-brand px-6 py-2 rounded-full font-semibold hover:bg-brand hover:text-white transition">
                         Download CV
+                    </a>                    
+                    <a
+                        href="http://linkedin.com/in/esther-kentomahun-778678300"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Visit my LinkedIn profile"
+                        className="text-dark hover:text-brand transition"><FaLinkedin size={28} />
+                    </a>
+                    <a
+                        href="https://github.com/esther-kentomahun"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Visit my GitHub profile"
+                        className="text-dark hover:text-brand transition"><FaGithub size={28} />
                     </a>
                 </div>
             </div>
